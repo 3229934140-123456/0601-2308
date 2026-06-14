@@ -1,0 +1,175 @@
+import { Notice, Warning, Activity, Todo } from '@/types';
+
+export const notices: Notice[] = [
+  {
+    id: 'n1',
+    title: '关于开展2024年春季农业技术培训的通知',
+    content: '为提升我乡农业生产水平，定于3月15日在乡农技站举办春季农业技术培训班，内容包括水稻种植、病虫害防治等。请各村组织农户积极参加。',
+    publishDate: '2024-02-20',
+    publisher: '乡农技站',
+    scope: '全乡',
+    readCount: 185,
+    totalCount: 258,
+    isRead: true,
+  },
+  {
+    id: 'n2',
+    title: '农村低保年度核查工作通知',
+    content: '根据县民政局要求，我乡将于3月1日至3月31日开展农村低保年度核查工作。请各村务必高度重视，认真组织核查，确保低保政策公平公正。',
+    publishDate: '2024-02-15',
+    publisher: '乡民政办',
+    scope: '全乡',
+    readCount: 12,
+    totalCount: 18,
+    isRead: false,
+  },
+  {
+    id: 'n3',
+    title: '东河村村委会换届选举公告',
+    content: '东河村第十一届村民委员会换届选举定于4月10日举行。选民登记时间为3月10日至3月20日，请符合条件的村民及时到村委会登记。',
+    publishDate: '2024-02-10',
+    publisher: '东河村委会',
+    scope: '东河村',
+    readCount: 280,
+    totalCount: 320,
+    isRead: true,
+  },
+  {
+    id: 'n4',
+    title: '森林防火安全提醒',
+    content: '当前正值森林防火期，气温回升，风干物燥，森林火险等级较高。请各村加强森林防火宣传，严禁野外用火，确保森林防火安全。',
+    publishDate: '2024-02-08',
+    publisher: '乡林业站',
+    scope: '全乡',
+    readCount: 198,
+    totalCount: 258,
+    isRead: false,
+  },
+  {
+    id: 'n5',
+    title: '中心村人居环境整治行动通知',
+    content: '为改善我村人居环境，定于2月25日开展全村环境卫生大扫除活动。请各村民组组织村民积极参与，共同建设美丽家园。',
+    publishDate: '2024-02-05',
+    publisher: '中心村委会',
+    scope: '中心村',
+    readCount: 420,
+    totalCount: 560,
+    isRead: true,
+  },
+];
+
+export const warnings: Warning[] = [
+  {
+    id: 'w1',
+    type: 'danger',
+    title: '低保即将到期',
+    description: '刘德财等5户低保3月底到期，需及时复核',
+    date: '2024-02-20',
+  },
+  {
+    id: 'w2',
+    type: 'warning',
+    title: '土地承包到期预警',
+    description: '西平村30户土地承包合同6月底到期',
+    date: '2024-02-18',
+  },
+  {
+    id: 'w3',
+    type: 'warning',
+    title: '事项办理超时',
+    description: '张建国贫困证明办理已超3天',
+    date: '2024-02-22',
+  },
+  {
+    id: 'w4',
+    type: 'info',
+    title: '监测户收入偏低',
+    description: '黄秀莲户本季度收入低于监测线',
+    date: '2024-02-15',
+  },
+  {
+    id: 'w5',
+    type: 'danger',
+    title: '春季森林防火',
+    description: '近期高温少雨，火险等级高，需加强巡查',
+    date: '2024-02-21',
+  },
+];
+
+export const activities: Activity[] = [
+  {
+    id: 'a1',
+    title: '乡领导调研东河村产业发展',
+    date: '2024-02-22',
+    type: '调研',
+  },
+  {
+    id: 'a2',
+    title: '春季植树造林活动',
+    date: '2024-02-20',
+    type: '活动',
+  },
+  {
+    id: 'a3',
+    title: '低保入户核查工作',
+    date: '2024-02-18',
+    type: '工作',
+  },
+  {
+    id: 'a4',
+    title: '农业技术培训讲座',
+    date: '2024-02-15',
+    type: '培训',
+  },
+  {
+    id: 'a5',
+    title: '村两委工作例会',
+    date: '2024-02-12',
+    type: '会议',
+  },
+];
+
+export const todos: Todo[] = [
+  {
+    id: 't1',
+    title: '审核刘德财低保申请',
+    type: '低保',
+    deadline: '2024-02-25',
+    priority: 'high',
+  },
+  {
+    id: 't2',
+    title: '办理张建国贫困证明',
+    type: '证明',
+    deadline: '2024-02-23',
+    priority: 'high',
+  },
+  {
+    id: 't3',
+    title: '吴明辉宅基地规划审批',
+    type: '宅基地',
+    deadline: '2024-02-28',
+    priority: 'medium',
+  },
+  {
+    id: 't4',
+    title: '赵小满产业扶持资金审核',
+    type: '资金',
+    deadline: '2024-03-01',
+    priority: 'medium',
+  },
+  {
+    id: 't5',
+    title: '黄秀莲监测户季度走访',
+    type: '走访',
+    deadline: '2024-03-05',
+    priority: 'low',
+  },
+  {
+    id: 't6',
+    title: '春季防火安全检查',
+    type: '安全',
+    deadline: '2024-02-26',
+    priority: 'high',
+  },
+];
